@@ -145,7 +145,7 @@ As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it ever
 
 #### Can I link my business bank account to Tolteck so paid invoices are ticked automatically?
 
-Partly. Tolteck's help centre shows no bank sync: you set the status Payée by hand. With Cotlet, your agent compares your unpaid invoices with the payments in your online bank, signed in in the same Cloud Browser, and lists the matches. Nothing changes until you say yes.
+Yes. Tolteck's help centre shows no bank sync: you set Payée by hand. With Cotlet, an automation compares your unpaid invoices with payments in your online bank every day, signed in in your Cloud Browser, and sets Payée on the matches. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare my unpaid Tolteck invoices with this month's incoming payments in my online bank and list the matches. Do not change anything yet."
 
@@ -179,7 +179,7 @@ Ask your agent: "Read my Tolteck dashboard for last quarter and give me total re
 
 #### How do I add the legal mention for reduced VAT (5.5% or 10%) and the CEE wording to every quote at once in Tolteck?
 
-Partly. Tolteck has help articles for the reduced VAT mention and the CEE wording, and you add them to each document. With Cotlet, your agent opens each draft quote you name and adds the right mention. Nothing changes until you say yes.
+Yes. Tolteck has help articles for the reduced VAT mention and the CEE wording, and you add them to each document. With Cotlet, your agent opens each draft quote you name and adds the right mention. Nothing is changed until you say yes. After that it does all the quotes itself.
 
 Ask your agent: "Open my draft Tolteck quotes for the Oak Street renovation and add the reduced VAT legal mention to each one. Show me the list first."
 
@@ -203,7 +203,7 @@ As an API endpoint: Yes. Save the monthly read as an endpoint in Cotlet and call
 
 #### How do I connect Tolteck to my accountant's software (Pennylane, QuickBooks, Sage) so I stop sending Excel files?
 
-Partly. Tolteck's help centre lists an Excel export for the accountant and Pennylane for receiving e-invoices, and no accounting sync. With Cotlet, your agent reads the invoices in Tolteck and enters them in your accounting tool, both signed in in your Cloud Browser. Nothing is entered until you say yes.
+Yes. Tolteck's help centre lists an Excel export for the accountant and no accounting sync. With Cotlet, an automation reads new invoices in Tolteck every day and enters them in your accounting tool, both signed in in your Cloud Browser. Nothing is entered until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Take this month's Tolteck invoices and enter them in Pennylane with client, date, amount and VAT. Show me the list before you enter anything."
 
@@ -219,25 +219,25 @@ Ask your agent: "List my Tolteck clients and invoices with a missing address or 
 
 #### How do I import my client list from Excel into Tolteck without typing each one?
 
-Partly. Tolteck's help centre describes a client export to Excel, but no self-serve client import. With Cotlet, your agent reads your spreadsheet and adds each client in Tolteck with address and phone. Nothing is created until you say yes.
+Yes. Tolteck's help centre describes a client export to Excel, but no self-serve client import. With Cotlet, your agent reads your spreadsheet and adds each client in Tolteck with address and phone. Nothing is created until you say yes. After that it adds the whole list itself.
 
 Ask your agent: "Take the clients in this spreadsheet and add each one to Tolteck with address and phone. Show me the first five before you start."
 
 #### How do I import my own works library (ouvrages and prices) into Tolteck? Is there a limit?
 
-Partly. Tolteck's support imports a library for you from an Excel file, up to 250 references. With Cotlet, your agent can also add works and materials one by one in your Tolteck library from your price list. Nothing is created until you say yes.
+Yes. Tolteck's support imports a library for you from an Excel file, up to 250 references. With Cotlet, your agent adds works and materials in your Tolteck library one by one from your price list, with no limit of 250. Nothing is created until you say yes. After that it adds the whole list itself.
 
 Ask your agent: "Take the works and prices in this spreadsheet and add each to my Tolteck library. Show me the first five before you start."
 
 #### How do I connect my Point.P or Cédéo account to Tolteck so my negotiated prices appear in my quotes?
 
-Partly. Tolteck connects a Point.P or Cédéo account itself, from its own settings, and a quote can search a supplier for a material. With Cotlet, your agent runs that search for each material of a draft quote and lists prices that look different from your library. Nothing changes until you say yes.
+Yes. Tolteck connects a Point.P or Cédéo account from its own settings. With Cotlet, an automation runs that search for each material of a draft quote and updates the prices in your library that differ. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "For each material in my draft Tolteck quote, search my supplier price and list those that differ from my library. Do not change anything."
 
 #### How do I move all my quotes and clients from Tolteck to another software and keep numbering and history?
 
-Partly. Tolteck exports quotes, invoices and clients to Excel only, and no FEC export is described. With Cotlet, your agent exports them and adds clients and documents in the new software, signed in in the same Cloud Browser. Nothing is created until you say yes.
+Partly. Tolteck exports quotes, invoices and clients to Excel only, and no FEC export is described. With Cotlet, your agent exports them and adds clients and documents in the new software, signed in in the same Cloud Browser. Old invoice numbers and legal history stay as the new software allows. Nothing is created until you say yes.
 
 Ask your agent: "Export my Tolteck clients, quotes and invoices to Excel and keep their numbers and dates, so I can load them into my new software."
 
